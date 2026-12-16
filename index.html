@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Обратная связь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Обратная связь</h1>
+        <p class="hint">Для проверки используйте вымышленные данные и тестовый файл.</p>
+
+        <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+            <label for="full-name">ФИО</label>
+            <input class="field" id="full-name" name="full_name" type="text" required>
+
+            <label for="email">Email</label>
+            <input class="field" id="email" name="email" type="email" required>
+
+            <fieldset>
+                <legend>Откуда узнали о нас?</legend>
+                <label class="choice">
+                    <input type="radio" name="source" value="search" required>
+                    Из поиска
+                </label>
+                <label class="choice">
+                    <input type="radio" name="source" value="friends">
+                    От знакомых
+                </label>
+                <label class="choice">
+                    <input type="radio" name="source" value="other">
+                    Другое
+                </label>
+            </fieldset>
+
+            <label for="type">Тип обращения</label>
+            <select class="field" id="type" name="type" required>
+                <option value="" selected disabled>Выберите тип обращения</option>
+                <option value="complaint">Жалоба</option>
+                <option value="suggestion">Предложение</option>
+            </select>
+
+            <label for="message">Текст сообщения</label>
+            <textarea class="field" id="message" name="message" rows="4" required></textarea>
+
+            <label for="attachment">Вложение (необязательно)</label>
+            <input class="field" id="attachment" name="attachment" type="file">
+
+            <label class="choice">
+                <input type="checkbox" name="consent" value="yes" required>
+                Даю согласие на обработку персональных данных
+            </label>
+
+            <button type="submit">Отправить</button>
+        </form>
+
+        <p class="page-link"><a href="login.html">Перейти к форме входа</a></p>
+    </main>
+</body>
+</html>

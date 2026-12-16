@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+    <main class="card">
+        <h1>Вход</h1>
+        <p class="hint">Введите тестовый логин и пароль. Сервис покажет их в ответе.</p>
+
+        <form action="https://httpbin.org/post" method="post">
+            <label for="login">Логин</label>
+            <input class="field" id="login" name="login" type="text" autocomplete="username" required>
+
+            <label for="password">Пароль</label>
+            <input class="field" id="password" name="password" type="password" autocomplete="current-password" required>
+
+            <label class="choice">
+                <input type="checkbox" name="remember" value="yes">
+                Запомнить меня
+            </label>
+
+            <button type="submit">Войти</button>
+        </form>
+
+        <p class="page-link"><a href="index.html">Вернуться к обратной связи</a></p>
+    </main>
+</body>
+</html>
